@@ -1,0 +1,6 @@
+@BAZA.WebApi_HostAddress = http://localhost:5014
+
+GET {{BAZA.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
